@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="스크린샷(199)" src="https://github.com/user-attachments/assets/f6b3d685-0e55-47d0-b1b2-b6ec9d1a3c28" /># archicheck-demo
+# archicheck-demo
 
 [ArchiCheck](https://github.com/Jindahye/archicheck)의 동작을 검증하기 위한 **E2E 테스트용 저장소**입니다.
 ArchiCheck 팀 프로젝트에서 GitHub 연동(Webhook 수신·서명 검증, GitHub API 클라이언트, PR 코멘트)을 맡아 구현했고,
@@ -15,7 +15,7 @@ ArchiCheck 팀 프로젝트에서 GitHub 연동(Webhook 수신·서명 검증, G
 PR #1을 열면 Webhook 수신 → 서명 검증 → 리포트 생성 → PR 코멘트 게시까지
 GitHub 연동 흐름이 끝까지 동작하는 것을 확인했습니다.
 
-![PR 코멘트]! [Uploading 스크린샷(199).png…]()
+<img width="800" alt="PR 코멘트" src="https://github.com/user-attachments/assets/f6b3d685-0e55-47d0-b1b2-b6ec9d1a3c28" />
 
 
 이 테스트에서는 "변경 분석 실패" 코멘트가 달리는 것이 의도된 결과이며,
